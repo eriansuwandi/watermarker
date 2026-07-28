@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "watermarker",
+  "compatibility_date": "2026-07-01",
+
+  // No "main" entry: this is an assets-only Worker. Cloudflare serves ./out
+  // straight from the edge with no Worker invocation and no billed requests.
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
