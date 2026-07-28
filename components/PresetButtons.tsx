@@ -18,7 +18,7 @@ export function PresetButtons({ onSelect }: PresetButtonsProps) {
   const presets = [
     `For verification purposes only — ${stamp}`,
     `Copy — not valid as ID — ${stamp}`,
-    `Provided to Luminary — ${stamp}`,
+    `Provided to John — ${stamp}`,
   ].map((preset) => preset.slice(0, MAX_TEXT_LENGTH));
 
   return (
